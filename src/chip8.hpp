@@ -46,6 +46,7 @@ public:
 
     void Cycle();   // fetch opcode from memory
     void Execute(); // decode and call the right function
+    void TickTimer();
 
     // machine state
     uint8_t registers[16]{}; // 16 8-Bit registers V0-VF

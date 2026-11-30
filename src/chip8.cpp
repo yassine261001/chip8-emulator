@@ -412,7 +412,9 @@
 
         // decode + execute
         Execute();
+    }
 
+    void Chip8::TickTimer() {
         if (delayTimer > 0) --delayTimer;
         if (soundTimer > 0) --soundTimer;
     }
@@ -462,7 +464,7 @@
                     case 0xA1: OP_ExA1(); break;
                 }
                 break;
-                
+
             case 0xF000:
                 switch (opcode & 0x00FFu) {
                     case 0x07: OP_Fx07(); break;
