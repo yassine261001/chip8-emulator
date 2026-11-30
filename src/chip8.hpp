@@ -44,6 +44,9 @@ public:
     void OP_Fx55(); // LD[I], Vx
     void OP_Fx65(); // LD Vx, [I]
 
+    void Cycle(); // fetch opcode from memory
+    void Execute(); // decode and call the right function
+
     // machine state
     uint8_t registers[16]{}; // 16 8-Bit registers V0-VF
     uint8_t memory[4096]{};  // 4096KB memory 0x000-0xFFF
