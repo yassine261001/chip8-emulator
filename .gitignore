@@ -73,3 +73,5 @@ Testing/
 
 #DS Store
 .DS_Store
+
+.vscode/

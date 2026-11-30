@@ -2,6 +2,7 @@
 #include <fstream>
 #include <iostream>
 #include <chrono>
+#include <cstring>
 
 // Chip-8 memory from 0x000 to 0x1FF reserved
     const unsigned int START_ADDRESS = 0x200;
@@ -391,7 +392,7 @@
     void Chip8::OP_Fx55() {
         uint8_t Vx = (opcode & 0x0F00u) >> 8u;
 
-        for (uint8_t i = 0; i <= 0; ++i) {
+        for (uint8_t i = 0; i <= Vx; ++i) {
             memory[index + i] = registers[i];
         }
     }
@@ -445,7 +446,9 @@
                     case 0x6: OP_8xy6(); break;
                     case 0x7: OP_8xy7(); break;
                     case 0xE: OP_8xyE(); break;
-                } 
+                }
+                break;
+    
             case 0x9000: OP_9xy0(); break;
 
             case 0xA000: OP_Annn(); break;
@@ -458,7 +461,8 @@
                     case 0x9E: OP_Ex9E(); break;
                     case 0xA1: OP_ExA1(); break;
                 }
-
+                break;
+                
             case 0xF000:
                 switch (opcode & 0x00FFu) {
                     case 0x07: OP_Fx07(); break;

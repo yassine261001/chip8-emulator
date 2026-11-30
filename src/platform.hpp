@@ -1,4 +1,5 @@
 #include <SDL.h>
+#pragma once
 
 class Platform
 {
