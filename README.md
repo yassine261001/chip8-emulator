@@ -109,13 +109,6 @@ Memory layout:
 | `0x000–0x1FF` | Reserved (originally the interpreter); the font is stored at `0x050` |
 | `0x200–0xFFF` | Program (ROM) and working memory |
 
-## Known limitations and next steps
-
-- [ ] Clip sprites at the screen edges in `Dxyn` instead of writing past the buffer
-- [ ] Run the full [Timendus test suite](https://github.com/Timendus/chip8-test-suite) and document the results
-- [ ] Configurable quirks (shift, load/store and jump behavior differ between interpreters)
-- [ ] Sound (a beep while the sound timer is above 0)
-- [ ] CMake build for easier cross-platform builds
 
 ## What I learned
 
@@ -131,4 +124,3 @@ Memory layout:
 - [Austin Morlan – Building a CHIP-8 Emulator (C++)](https://austinmorlan.com/posts/chip8_emulator/), the guide this project follows
 - [Cowgod's Chip-8 Technical Reference](http://devernay.free.fr/hacks/chip8/C8TECH10.HTM)
 - [Tobias V. Langhoff – Guide to making a CHIP-8 emulator](https://tobiasvl.github.io/blog/write-a-chip-8-emulator/)
-- [Timendus CHIP-8 test suite](https://github.com/Timendus/chip8-test-suite)
