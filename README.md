@@ -2,9 +2,9 @@
 
 A CHIP-8 interpreter written in C++20, with SDL2 for graphics and input. It runs the classic CHIP-8 games such as Pong, Tetris, Breakout and Space Invaders.
 
-![IBM logo test ROM running in the emulator](docs/ibm-logo.png)
+<img width="2632" height="1386" alt="image" src="https://github.com/user-attachments/assets/fed93590-cc9c-4ff0-a7c1-ed78cb7cc340" />
 
-<!-- Add a GIF of Tetris or Brix here, e.g. docs/tetris.gif -->
+<img width="2514" height="1324" alt="image" src="https://github.com/user-attachments/assets/2dbced17-ba8f-451c-826a-2957f25dc94f" />
 
 ## What is CHIP-8?
 
@@ -113,11 +113,11 @@ Memory layout:
 ## What I learned
 
 - How a CPU works: registers, program counter, stack, and the fetch-decode-execute cycle
-- Reading and decoding machine code with bit masks and shifts
-- How sprites and a framebuffer turn bytes into pixels
+- Reading and decoding machine code with bit masks and shifting
+- getting familiar with how sprites and a framebuffer turn bytes into pixels
 - Timing: separating CPU speed from 60 Hz timers
 - Structuring a C++ project with headers, source files and a platform layer
-- Using SDL2 for windowing, rendering and input
+- slowly getting into using SDL for windowing, rendering and input
 
 ## References
 
