@@ -1,7 +1,7 @@
 #include "chip8.hpp"
 #include <iostream>
 #include <chrono>
-#include <platform.hpp>
+#include "platform.hpp"
 
 int main(int argc, char* argv[]) {
     
